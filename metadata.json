@@ -1,0 +1,7 @@
+{
+  "name": "Remix: KnitFlow - 智能编织助记器",
+  "description": "一款专为编织爱好者设计的智能辅助工具。支持AI图解解析、逐行编织进度追踪、文字与图表模式同步高亮。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
